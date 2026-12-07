@@ -1,15 +1,13 @@
 def bootstrap():
-    score = int(input('请输入你的成绩'))
-    if score > 100:
-        print('作弊?!')
-    elif score >= 90:
-        print('A')
-    elif score >= 80:
-        print('B')
-    elif score >= 70:
-        print('C')
-    else:
-        print('D')
+    day = 6
+
+    match day:
+        case 1 | 2 | 3 | 4 | 5:
+            print("工作日")
+        case 6 | 7:
+            print("周末")
+        case _:
+            print("无效日期")
 
 if __name__ == '__main__':
     bootstrap()
