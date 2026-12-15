@@ -70,6 +70,8 @@ def bootstrap():
     print(f'str({e2}) ===> {type(r2)} {r2}')
     print(f'str({e3}) ===> {type(r3)} {r3}')
     print(f'str({e4}) ===> {type(r4)} {r4}')
+    print(f'str({[1,2,3,4,5]}) ===> {type(str([1,2,3,4,5]))} {str([1,2,3,4,5])}')
+    print(f'str({(1,2,3,4,5)}) ===> {type(str((1,2,3,4,5)))} {str((1,2,3,4,5))}')
 
 if __name__ == '__main__':
     bootstrap()
